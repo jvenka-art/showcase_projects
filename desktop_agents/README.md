@@ -15,7 +15,7 @@ The default launch shows a floating play button and tray icon. Its right-click m
 
 For another project, install this folder into its Python environment with pip install. The desktop-agents command starts the UI. Windows, Python 3.11+, Tkinter and an unlocked interactive desktop are required. Importing desktop_agents starts no UI, capture, microphone or API calls.
 
-Gemini reads GEMINI_API_KEY or GOOGLE_API_KEY; OpenAI reads OPENAI_API_KEY. Select provider/model in Settings. Keys remain environment variables. Settings are independent of SQLEmbedder's AI integration. The editable checkout uses launch_config.json. An installed wheel needs external JSON configuration: set DESKTOP_AGENTS_CONFIG, or create desktop-agents.json in the working directory. Relative aliases resolve from the config folder.
+Gemini reads GEMINI_API_KEY or GOOGLE_API_KEY; OpenAI reads OPENAI_API_KEY from windows environmental variables or from files pasted in the main folder. Select provider/model in Settings. The editable checkout uses launch_config.json. An installed wheel needs external JSON configuration: set DESKTOP_AGENTS_CONFIG, or create desktop-agents.json in the working directory. Relative aliases resolve from the config folder.
 
 ## Speak, interrupt and take notes
 
