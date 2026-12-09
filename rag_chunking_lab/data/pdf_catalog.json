@@ -1,0 +1,8 @@
+[
+  {"title": "Operations briefing boundary teaching case", "file": "boundary_challenge.pdf", "kind": "Bundled deliberately constructed fixture", "purpose": "Mixed-topic paragraph; try Gemini embeddings, 650 characters, threshold 0.80 and top-k 1. Inspect the normal rule and exception. Not a general benchmark."},
+  {"title": "Northstar employee policy", "file": "employee_policy.pdf", "kind": "Bundled fictional fixture", "purpose": "Rules, exceptions, deadlines and unrelated topics; five labelled benchmark questions across both fixtures."},
+  {"title": "Northstar support policy", "file": "support_policy.pdf", "kind": "Bundled fictional fixture", "purpose": "Response targets, update frequency, refund exceptions; generated from policies.json."},
+  {"title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks", "url": "https://arxiv.org/pdf/2005.11401", "kind": "Optional public research PDF", "purpose": "Try questions about parametric and non-parametric memory. User supplies exact evidence annotations; not part of scored fixtures."},
+  {"title": "Lost in the Middle: How Language Models Use Long Contexts", "url": "https://arxiv.org/pdf/2307.03172", "kind": "Optional public research PDF", "purpose": "Explore evidence position and long context limitations. User supplies annotations."},
+  {"title": "Is Semantic Chunking Worth the Computational Cost?", "url": "https://aclanthology.org/2025.naacl-findings.114.pdf", "kind": "Optional public research PDF", "purpose": "Discuss when semantic chunking is worth its cost. A research reference, not proof of our demo's superiority."}
+]

@@ -1,0 +1,10 @@
+{
+  "sites": {
+    "Gmail": "https://mail.google.com/",
+    "Outlook": "https://outlook.live.com/mail/",
+    "Outlook work": "https://outlook.office.com/mail/"
+  },
+  "projects": {},
+  "project_roots": ["%USERPROFILE%/OneDrive/Documents/ChatGPT"],
+  "executables": {}
+}

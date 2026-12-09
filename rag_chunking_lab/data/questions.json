@@ -1,0 +1,7 @@
+[
+  {"text": "Can a probationary employee claim relocation expenses, and what approval is required?", "document": "employee_policy.pdf", "evidence": ["Probationary employees are normally ineligible for relocation reimbursement.", "An exception permits probationary employees to claim relocation expenses when the department director approves the move in writing."]},
+  {"text": "What is the relocation claim deadline?", "document": "employee_policy.pdf", "evidence": ["Relocation claims must be submitted within 30 calendar days of the move."]},
+  {"text": "Does mandatory compliance training reduce the annual learning allowance?", "document": "employee_policy.pdf", "evidence": ["The annual learning allowance is 1200 demo credits per employee.", "Mandatory compliance training does not reduce the learning allowance."]},
+  {"text": "How quickly does support respond to a priority-one incident and how often are updates sent?", "document": "support_policy.pdf", "evidence": ["Priority-one incidents receive a response within 15 minutes, 24 hours a day.", "Customers receive updates every 30 minutes until service is restored."]},
+  {"text": "Can a renewal payment be refunded for a duplicate charge, and what evidence is needed?", "document": "support_policy.pdf", "evidence": ["A renewal refund is allowed if a duplicate charge is confirmed by the billing team.", "Duplicate-charge refund requests must include both transaction identifiers."]}
+]

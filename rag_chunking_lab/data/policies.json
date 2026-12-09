@@ -1,0 +1,30 @@
+[
+  {
+    "name": "employee_policy",
+    "title": "Northstar Employee Policy — Fictional Demo",
+    "sections": [
+      ["Travel booking", "Employees book business travel through the company portal. Economy travel is standard for domestic flights. Booking references must be attached to expense claims. Personal upgrades are paid by the traveller. Hotel reservations should be cancellable wherever practical. The travel desk reviews itinerary changes during office hours."],
+      ["Relocation eligibility", "Permanent employees may claim relocation expenses after completing probation. Probationary employees are normally ineligible for relocation reimbursement. An exception permits probationary employees to claim relocation expenses when the department director approves the move in writing. The approval must be attached to the relocation claim. Relocation claims must be submitted within 30 calendar days of the move."],
+      ["Equipment purchases", "Company laptops are ordered by the IT service desk. Monitors are supplied from local inventory where available. Employees must return old devices before replacements are shipped. The company does not reimburse privately purchased laptops. Accessories require a purchase order. This equipment policy does not change relocation eligibility."],
+      ["Remote work", "Employees may work remotely for up to two days each week with manager approval. Working from another country requires a separate legal review before travel. Home internet charges are not reimbursed. Temporary medical accommodations are reviewed individually by Human Resources."],
+      ["Learning expenses", "The annual learning allowance is 1200 demo credits per employee. Courses require manager approval before enrolment. Unused allowance expires at the end of the calendar year. Mandatory compliance training does not reduce the learning allowance. Certification exams may be reimbursed after a passing result."]
+    ]
+  },
+  {
+    "name": "support_policy",
+    "title": "Northstar Support Handbook — Fictional Demo",
+    "sections": [
+      ["Support channels", "Customers can open support requests through the portal or by email. Include the account identifier and a short description. General questions are handled during business hours. Duplicate requests may be merged into a single case. The support team never asks for account passwords."],
+      ["Priority incidents", "A priority-one incident means the production service is unavailable for all users. Priority-one incidents receive a response within 15 minutes, 24 hours a day. A named incident commander coordinates recovery. Customers receive updates every 30 minutes until service is restored. Priority-two incidents affect some users and receive a response within four business hours."],
+      ["Refunds and exceptions", "Annual subscriptions are refundable within 14 days of the first payment. Renewal payments are normally non-refundable. A renewal refund is allowed if a duplicate charge is confirmed by the billing team. Duplicate-charge refund requests must include both transaction identifiers. Approved refunds return to the original payment method."],
+      ["Maintenance windows", "Scheduled maintenance is announced at least seven days in advance. Maintenance normally takes place on Sunday morning. Emergency security maintenance may occur without advance notice. Status updates are published on the service status page. Maintenance announcements do not alter the duplicate-charge refund exception."]
+    ]
+  },
+  {
+    "name": "boundary_challenge",
+    "title": "Operations Briefing — Boundary Teaching Case",
+    "sections": [
+      ["Weekly briefing", "The observatory opens its visitor gallery on Friday evenings. Telescope reservations are handled by the astronomy club. Visitors should bring warm clothing for the outdoor viewing platform. Cloud cover can prevent observations of distant planets. The planetarium offers an indoor presentation when the weather is unsuitable. The gallery closes at ten in the evening after the final viewing session. Permanent employees may claim relocation expenses after completing probation. Probationary employees are normally ineligible for relocation reimbursement. An exception permits probationary employees to claim relocation expenses when the department director approves the move in writing. The approval must be attached to the relocation claim."]
+    ]
+  }
+]

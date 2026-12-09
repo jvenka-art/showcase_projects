@@ -1,0 +1,15 @@
+.venv/
+*.egg-info/
+build/
+dist/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+outputs/
+**/docs/rendered/
+
+.env
+.env.*
+*.db
+*.db-shm
+*.db-wal

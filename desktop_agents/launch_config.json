@@ -1,0 +1,15 @@
+{
+  "sites": {
+    "Gmail": "https://mail.google.com/",
+    "Outlook": "https://outlook.live.com/mail/",
+    "Outlook work": "https://outlook.office.com/mail/"
+  },
+  "project_roots": [
+    "C:/Users/jayar/OneDrive/Documents/ChatGPT"
+  ],
+  "projects": {
+    "SQL Embedder": "../../SQLEmbedder",
+    "showcase projects": "../"
+  },
+  "executables": {}
+}
