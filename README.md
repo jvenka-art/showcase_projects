@@ -1,6 +1,6 @@
 # Python architecture showcases
 
-A showcase of AI product innovation and end-to-end execution, featuring Screen Worker AI for intelligent screen-based workflow automation and Semantic Chunking Checker for evaluating semantic segmentation in RAG pipelines. Bridging AI engineering, product strategy and technical program leadership.
+A showcase of AI product innovation and end-to-end execution, featuring Screen Worker AI for intelligent screen-based workflow automation and Semantic Chunking Checker for evaluating semantic segmentation in RAG pipelines. Bridging AI engineering, product strategy and usability.
 
 # Overview
 - Python business logic, LangGraph orchestration and multiple agents shown where useful.
