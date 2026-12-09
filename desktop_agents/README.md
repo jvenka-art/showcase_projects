@@ -1,6 +1,6 @@
 # Desktop Agents companion
 
-A small Windows companion for spoken requests, screen alerts and scheduled work. Each job has one named agent owner. Planning, observation, action and verification stay inside that owner. Multiple owners share a serial desktop runner so they do not compete for focus. The implementation is ready for review; live speech, hosted vision monitoring and an overnight document job still need an end-to-end trial.
+A small Windows companion for spoken requests, screen alerts and scheduled work. Each job has one named agent owner. Planning, observation, action and verification stay inside that owner. Multiple owners share a serial desktop runner so they do not compete for focus. The implementation is ready for review; live speech, hosted vision monitoring and an overnight document job still need an end-to-end trial. 
 
 ## Install and launch
 
